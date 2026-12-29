@@ -1,1155 +1,223 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Danushka Ariyarathna</title>
-
-    <!--
-    - favicon
-  -->
-    <link
-      rel="shortcut icon"
-      href="./assets/images/logo.ico"
-      type="image/x-icon"
-    />
-
-    <!--
-    - custom css link
-  -->
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    />
-    <!--
-    - google font link
-  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-
-  <body>
-    <!--
-    - #MAIN
-  -->
-
-    <main>
-      <!--
-      - #SIDEBAR
-    -->
-
-      <aside class="sidebar" data-sidebar>
-        <div class="sidebar-info">
-          <figure class="avatar-box">
-            <img
-              src="./assets/images/my-coat-avatar.png"
-              alt="Richard hanrick"
-              width="80"
-            />
-          </figure>
-
-          <div class="info-content">
-            <h1 class="name" title="Richard hanrick">Danushka Ariyarathna</h1>
-
-            <p class="title">Crafting Digital Solutions</p>
-          </div>
-
-          <button class="info_more-btn" data-sidebar-btn>
-            <span>Show Contacts</span>
-
-            <ion-icon name="chevron-down"></ion-icon>
-          </button>
-        </div>
-
-        <div class="sidebar-info_more">
-          <div class="separator"></div>
-
-          <ul class="contacts-list">
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="mail-outline"></ion-icon>
-              </div>
-
-              <div class="contact-info">
-                <p class="contact-title">Email</p>
-
-                <a href="mailto:danushka@syetalabs.biz" class="contact-link"
-                  >danushka@syetalabs.biz</a
-                >
-              </div>
-            </li>
-
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="phone-portrait-outline"></ion-icon>
-              </div>
-
-              <div class="contact-info">
-                <p class="contact-title">Phone</p>
-
-                <a href="tel:+94719507754" class="contact-link"
-                  >+94 71 950 7754</a
-                >
-              </div>
-            </li>
-
-            <!-- <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1995-04-20">April 20, 1995</time>
-            </div>
-
-          </li> -->
-
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="location-outline"></ion-icon>
-              </div>
-
-              <div class="contact-info">
-                <p class="contact-title">Location</p>
-
-                <address>Kurunegala, Sri Lanka</address>
-              </div>
-            </li>
-          </ul>
-
-          <div class="separator"></div>
-
-          <ul class="social-list">
-            <li class="social-item">
-              <a
-                href="https://www.upwork.com/freelancers/~01ff99e4ed696d5c0a?viewMode=1"
-                class="social-link"
-              >
-                <ion-icon name="earth-outline"></ion-icon>
-              </a>
-            </li>
-
-            <li class="social-item">
-              <a
-                href="https://www.linkedin.com/in/dna-danushka/"
-                class="social-link"
-              >
-                <ion-icon name="logo-linkedin"></ion-icon>
-              </a>
-            </li>
-
-            <li class="social-item">
-              <a href="https://github.com/dnadanushka" class="social-link">
-                <ion-icon name="logo-github"></ion-icon>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </aside>
-
-      <!--
-      - #main-content
-    -->
-
-      <div class="main-content">
-        <!--
-        - #NAVBAR
-      -->
-
-        <nav class="navbar">
-          <ul class="navbar-list">
-            <li class="navbar-item">
-              <button class="navbar-link active" data-nav-link>About</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Resume</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Portfolio</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Blog</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Contact</button>
-            </li>
-          </ul>
-        </nav>
-
-        <!--
-        - #ABOUT
-      -->
-
-        <article class="about active" data-page="about">
-          <header>
-            <h2 class="h2 article-title">About me</h2>
-          </header>
-
-          <section class="about-text">
-            <p>
-              Hello! I'm Danushka, a Computer Engineer from Sri Lanka. I love
-              creating digital products. While hard engineering problems are
-              often fun, I'm most attracted to the rebellion toward
-              a quality digital lifestyle.
-            </p>
-
-            <p>
-              Shortly after completing the Engineering degree at Peradeniya
-              University, I founded the startup SyetaLabs where I work on a
-              wide variety of interesting and meaningful projects on a daily
-              basis.
-            </p>
-
-            <p>Currently, I'm working as the CEO at <a href="https://www.syetalabs.biz/">Syeta Labs</a> and CTO at <a href="https://www.syetalabs.biz/">Shield Technologies</a>.</p>
-
-          </section>
-
-          <!--
-          - service
-        -->
-
-          <section class="service">
-            <h3 class="h3 service-title">What i'm doing</h3>
-
-            <ul class="service-list">
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-app.svg"
-                    alt="mobile app icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Mobile apps</h4>
-
-                  <p class="service-item-text">
-                    Professional development of applications for iOS and
-                    Android.
-                  </p>
-                </div>
-              </li>
-
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-dev.svg"
-                    alt="Web development icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Web development</h4>
-
-                  <p class="service-item-text">
-                    High-quality development of sites at the professional level.
-                  </p>
-                </div>
-              </li>
-
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-design.svg
-                "
-                    alt="design icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">AI / Machine Learning</h4>
-
-                  <p class="service-item-text">
-                    Doing research based projects on AI and Machine Learning.
-                  </p>
-                </div>
-              </li>
-
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-design.svg"
-                    alt="camera icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">IoT Projects</h4>
-
-                  <p class="service-item-text">
-                    Doing IoT projects with the latest technologies.
-                  </p>
-                </div>
-              </li>
-            </ul>
-          </section>
-
-          <!--
-          - testimonials
-        -->
-
-          <section class="testimonials">
-            <h3 class="h3 testimonials-title">Testimonials</h3>
-
-            <ul class="testimonials-list has-scrollbar">
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-1.png"
-                      alt="Daniel lewis"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Puwasuru Ihalagedara
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      I hired Danushka Ariyarathne for my project. He exceeded
-                      expectations through a fast turnaround and delivered a
-                      100% working solution. I will definitely work with him
-                      again. It was very helpful post-delivery with good
-                      communication. An expert. A wonderful expert.
-                    </p>
-                  </div>
-                </div>
-              </li>
-
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-4.png"
-                      alt="Jessica miller"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Fabio Dantos
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      Danushka is a pretty good developer and have extensive
-                      knowledge of flutter and dart.
-                    </p>
-                  </div>
-                </div>
-              </li>
-
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-2.png"
-                      alt="Izzyle Ronx"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Emily evans
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      excellent developer! He did everything I asked and went
-                      above and beyond. Anything he didn't know, he quickly
-                      researched and found a resolution immediately. Danushka
-                      was always available and had great communication.
-                      Completely committed to finishing the task within the
-                      timeline. I'm upset I hadn't found him sooner but will
-                      definitely be using him again going forward!
-                    </p>
-                  </div>
-                </div>
-              </li>
-            </ul>
-          </section>
-
-          <!--
-          - testimonials modal
-        -->
-
-          <div class="modal-container" data-modal-container>
-            <div class="overlay" data-overlay></div>
-
-            <section class="testimonials-modal">
-              <button class="modal-close-btn" data-modal-close-btn>
-                <ion-icon name="close-outline"></ion-icon>
-              </button>
-
-              <div class="modal-img-wrapper">
-                <figure class="modal-avatar-box">
-                  <img
-                    src="./assets/images/avatar-1.png"
-                    alt="Daniel lewis"
-                    width="80"
-                    data-modal-img
-                  />
-                </figure>
-
-                <img src="./assets/images/icon-quote.svg" alt="quote icon" />
-              </div>
-
-              <div class="modal-content">
-                <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-                <time datetime="2021-06-14">14 June, 2021</time>
-
-                <div data-modal-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were
-                    very pleased with the work done. She has a lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum
-                    dolor sit amet, ullamcous cididt consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels
-                    dolore magnarels alia.
-                  </p>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          <!--
-          - clients
-        -->
-
-          <section class="clients">
-            <h3 class="h3 clients-title">Clients</h3>
-
-            <ul class="clients-list has-scrollbar">
-              <li class="clients-item">
-                <a href="#">
-                  <img src="./assets/images/download.png" alt="client logo" />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img src="./assets/images/noolean.png" alt="client logo" />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img src="./assets/images/silver.png" alt="client logo" />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img src="./assets/images/axi.png" alt="client logo" />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img src="./assets/images/hunger.png" alt="client logo" />
-                </a>
-              </li>
-
-              <!-- <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li> -->
-            </ul>
-          </section>
-        </article>
-
-        <!--
-        - #RESUME
-      -->
-
-        <article class="resume" data-page="resume">
-          <header>
-            <h2 class="h2 article-title">Resume</h2>
-          </header>
-
-          <section class="timeline">
-            <div class="title-wrapper">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
-              </div>
-
-              <h3 class="h3">Experience</h3>
-            </div>
-
-            <ol class="timeline-list">
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  Engineer - Technology Consultant
-                </h4>
-                <h5 class="timeline-text">Boolean Labs (PVT) ltd</h5>
-                <span>2023 — Present</span>
-
-                <p class="timeline-text">
-                  Contributed to projects using Angular, Flutter and React
-                  Native.
-                </p>
-              </li>
-
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  Director - Senior Software Engineer
-                </h4>
-                <h5 class="timeline-text">Syeta Labs (PVT) ltd</h5>
-                <span>2022 — 2023</span>
-
-                <p class="timeline-text">
-                  Worked in different aspects of the company including quality assurance,
-                   planning, budgeting, project management, sales, marketing and business 
-                   analytics while leading the mobile app development projects in flutter and andorid.
-
-                </p>
-              </li>
-
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  Software Engineer - Team Lead - Mobile
-                </h4>
-                <h5 class="timeline-text">Axienta (PVT) ltd</h5>
-                <span>2022 — 2022</span>
-
-                <p class="timeline-text">
-                  Leading the mobile team to revamp an ongoing 6 years old android(Java | Kotlin ) app to Flutter
-
-                </p>
-              </li>
-
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  Founder - Softwware Engineer
-                </h4>
-                <h5 class="timeline-text">Syeta Labs (PVT) ltd</h5>
-                <span>2020 — 2022</span>
-
-                <p class="timeline-text">
-                  Founded Syeta Labs (www.syetalabs.biz) and worked as Software Engineer, technical quality assurance engineer 
-                  and the chief sales and marketing officer. I had to practice managing projects, dealing with clients,
-                   and all other phases of the development lifecycle.
-
-
-
-                </p>
-              </li>
-
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  Software Engineer - Intern
-                </h4>
-                <h5 class="timeline-text">Seebo Networks Lanka (PVT) ltd</h5>
-                <span>2019 — 2019</span>
-
-                <p class="timeline-text">
-                  Worked on a Android IPTV firmware project. 
-                  Worked on the parent lancher app and build separate OTA update app as the main task. 
-                  Technologies: Android Studio, Java.
-
-
-
-
-                </p>
-              </li>
-
-            </ol>
-          </section>
-
-          <section class="timeline">
-            <div class="title-wrapper">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
-              </div>
-
-              <h3 class="h3">Education</h3>
-            </div>
-
-            <ol class="timeline-list">
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">Bsc.Eng Specialized in Computer Engineering</h4>
-                <h5 class="timeline-text">University of Peradeniya</h5>
-                <span>2015 — 2019</span>
-
-                <p class="timeline-text">
-                  GPA - 2.3
-                </p>
-              </li>
-
-              <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">GCE AL - Maths stream</h4>
-                <h5 class="timeline-text">St. Annes' College, Kurunegala</h5>
-                <span>2012 — 2014</span>
-
-                <p class="timeline-text">
-                  2A, 1B(Chemistry)
-                </p>
-                <p class="timeline-text">
-                 Island rant - 1290
-                </p>
-              </li>
-            </ol>
-          </section>
-
-          <section class="skill">
-            <h3 class="h3 skills-title">My skills</h3>
-
-            <ul class="skills-list content-card">
-              <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">Mobile app development</h5>
-                  <data value="95">95%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 95%"></div>
-                </div>
-              </li>
-
-              <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">Web development</h5>
-                  <data value="85">85%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 85%"></div>
-                </div>
-              </li>
-
-              <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">AI / Machine Learning</h5>
-                  <data value="75">75%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 75%"></div>
-                </div>
-              </li>
-
-              <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">IoT Projects</h5>
-                  <data value="80">80%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 80%"></div>
-                </div>
-              </li>
-            </ul>
-          </section>
-        </article>
-
-        <!--
-        - #PORTFOLIO
-      -->
-
-        <article class="portfolio" data-page="portfolio">
-          <header>
-            <h2 class="h2 article-title">Portfolio</h2>
-          </header>
-
-          <section class="projects">
-            <ul class="filter-list">
-              <li class="filter-item">
-                <button class="active" data-filter-btn>All</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>Mobile Apps</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>Web Apps</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>AI/IoT</button>
-              </li>
-            </ul>
-
-            <div class="filter-select-box">
-              <button class="filter-select" data-select>
-                <div class="select-value" data-selecct-value>
-                  Select category
-                </div>
-
-                <div class="select-icon">
-                  <ion-icon name="chevron-down"></ion-icon>
-                </div>
-              </button>
-
-              <ul class="select-list">
-                <li class="select-item">
-                  <button data-select-item>All</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>Mobile Apps</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>Web Apps</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>AI/IoT</button>
-                </li>
-              </ul>
-            </div>
-
-            <ul class="project-list">
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="mobile apps"
-              >
-                <a href="https://play.google.com/store/apps/details?id=com.cashinmobile.lb.customer&hl=en&gl=US">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/lbcim.png"
-                      alt="finance"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">LB CIM</h3>
-
-                  <p class="project-category">Fintech app for LB Finance Company</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="mobile apps"
-              >
-                <a href="https://www.linkedin.com/posts/axienta_axienta-mris-axientamris-activity-7150384548508258305-koMj?utm_source=share&utm_medium=member_desktop">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/mris.png"
-                      alt="orizon"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Vantage MRIS</h3>
-
-                  <p class="project-category">Medical Representative information system for Axienta (PVT) ltd</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="ai/iot"
-              >
-                <a href="https://github.com/tunerolf/JazzPad">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/jazz.png"
-                      alt="fundo"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Jazz Lamp</h3>
-
-                  <p class="project-category">AI integrated portable smart lamp with specialized ability to sync with music</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="mobile apps"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/fixy.png"
-                      alt="brawlhalla"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Fixy</h3>
-
-                  <p class="project-category">Service selling platform where buyer and sellers for different services can meet at one place</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web apps"
-              >
-                <a href="https://app.leadsnow.app/">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/leads.png"
-                      alt="dsm."
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">LeadSnow</h3>
-
-                  <p class="project-category">Advanced web
-                    scraping and machine learning
-                    platform.</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="mobile apps"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/myvac.png"
-                      alt="metaspark"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">My Vaccine</h3>
-
-                  <p class="project-category">Vaccine booking and distribution app</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web apps"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/inspect.png"
-                      alt="summary"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Swap Hub</h3>
-
-                  <p class="project-category">Platform
-                    for exchanging temporarily idle resources
-                    and services among non-profit organizations</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="ai/iot"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/tune.png"
-                      alt="task manager"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">TuneRolf - Music Head massager</h3>
-
-                  <p class="project-category">IoT head massaging device which syncs with music. Controling of the device is done via a mobile app</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="ai/iot"
-              >
-                <a href="https://github.com/dnadanushka/hand-gesture-recognition">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/hand.png"
-                      alt="arrival"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Hand Gesture Recognition</h3>
-
-                  <p class="project-category">Dynamic and static hand gesture recognition using Image Processing</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="ai/iot"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/paper.png"
-                      alt="arrival"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Paper Player</h3>
-
-                  <p class="project-category">Next Gen Music player with ability to detect music ablums and download the content automatically.</p>
-                </a>
-              </li>
-
-              <li
-              class="project-item active"
-              data-filter-item
-              data-category="mobile apps"
-            >
-              <a href="#">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img
-                    src="./assets/images/elite.png"
-                    alt="arrival"
-                    loading="lazy"
-                  />
-                </figure>
-
-                <h3 class="project-title">Elite Tapp</h3>
-
-                <p class="project-category">Share social media platforms, phone numbers, and business websites without any contact using NFC technology.</p>
-              </a>
-            </li>
-
-            <li
-            class="project-item active"
-            data-filter-item
-            data-category="mobile apps"
-          >
-            <a href="https://immersionmeditation.app/">
-              <figure class="project-img">
-                <div class="project-item-icon-box">
-                  <ion-icon name="eye-outline"></ion-icon>
-                </div>
-
-                <img
-                  src="./assets/images/immerse.png"
-                  alt="arrival"
-                  loading="lazy"
-                />
-              </figure>
-
-              <h3 class="project-title">Immerse Meditation</h3>
-
-              <p class="project-category">Music-aided meditation app that aims to make the world happier and healthier.</p>
-            </a>
-          </li>
-
-            </ul>
-          </section>
-        </article>
-
-        <!--
-        - #BLOG
-      -->
-
-        <article class="blog" data-page="blog">
-          <header>
-            <h2 class="h2 article-title">Blog</h2>
-          </header>
-
-          <section class="blog-posts">
-            <ul class="blog-posts-list">
-
-              <li class="blog-post-item">
-                <a href="https://www.linkedin.com/pulse/embracing-true-professionalism-its-more-than-just-ariyarathna/?trackingId=LH4YlOL%2FQuyUuYXr2ViE%2FA%3D%3D">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/preff.png"
-                      alt="Design conferences in 2022"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Work Ethics</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">May 24, 2023</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      Embracing True Professionalism: It's More Than Just Matching Clothes!
-                    </h3>
-
-                    <p class="blog-text">
-                      In today's fast-paced and ever-evolving professional world, the notion of professionalism extends beyond mere outward appearances. 
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="https://medium.com/@dnadanushka/flutter-easy-architecture-with-riverpod-and-hookconsumerwidget-7eb581d0f4e">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-1.png"
-                      alt="Design conferences in 2022"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Flutter</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Mar 16, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      Flutter MVP architecture with Riverpod and HookConsumerWidget
-                    </h3>
-
-                    <p class="blog-text">
-                      The provider was the most popular state management package which was used in the early days. The provider was reinvented as Riverpod with better usability and it has combined with hooks as well.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-            </ul>
-          </section>
-        </article>
-
-        <!--
-        - #CONTACT
-      -->
-
-        <article class="contact" data-page="contact">
-          <header>
-            <h2 class="h2 article-title">Contact</h2>
-          </header>
-          <div class="div" style="height: 100px;">
-
-          </div>
-          <p class="project-category" style="text-align: center;">Whatsapp me:</p>
-          <a href="tel:+94719507754" class="contact-link"
-          >
-          <h3 class="h3 blog-item-title" style="text-align: center;">
-           +94 71 950 7754
-          </h3> </a>
-          <div class="div" style="height: 50;">
-            <p class="project-category" style="text-align: center;">Email me:</p>
-            <h3 class="h3 blog-item-title" style="text-align: center;">
-              <a href="mailto:danushka@syetalabs.biz" class="contact-link"
-              >danushka@syetalabs.biz</a
-            >
-            </h3>
-          </div>
-        </article>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danushka Ariyarathna, senior software engineer and tech lead</title>
+<meta name="description" content="Senior software engineer and tech lead in Sri Lanka. 6+ years building mobile wallets, marketplaces, web and mobile apps, and AI assistants. Open to roles and client projects.">
+<link rel="canonical" href="https://danushka.site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danushka.site/">
+<meta property="og:title" content="Danushka Ariyarathna, senior software engineer and tech lead">
+<meta property="og:description" content="Mobile wallets, marketplaces, web and mobile apps, and AI assistants. Open to roles and client projects.">
+<meta property="og:image" content="https://danushka.site/assets/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#bfe4f2">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/yaldevi-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/sky.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Danushka Ariyarathna","alternateName":"Danushka Nuwan","jobTitle":"Senior Software Engineer","url":"https://danushka.site/","image":"https://danushka.site/assets/img/danushka.webp","address":{"@type":"PostalAddress","addressLocality":"Kurunegala","addressCountry":"LK"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Peradeniya"},"knowsLanguage":["en","si","ta"],"sameAs":["https://www.linkedin.com/in/dna-danushka/","https://github.com/dnadanushka","https://www.upwork.com/freelancers/~01ff99e4ed696d5c0a"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero">
+  <header class="top wrap">
+    <a class="name" href="#main">Danushka Ariyarathna</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#clients">For clients</a>
+      <a href="#recruiters">For recruiters</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="intro wrap" tabindex="-1">
+    <p class="greeting"><span lang="si">ආයුබෝවන්</span>, and welcome</p>
+    <h1>I’m Danushka. I build software people rely on every day.</h1>
+    <p class="lede">I’m a senior software engineer and tech lead in Sri Lanka. In 6+ years I’ve worked on two of the country’s mobile wallets, led a team of up to 15, and shipped web, mobile and AI products for clients abroad.</p>
+    <p class="doors">
+      <a class="button" href="#clients">I have a project</a>
+      <a class="button second" href="#recruiters">I’m hiring</a>
+    </p>
+  </main>
+
+  <div class="scene">
+    <img class="sun" src="assets/img/danushka.webp" width="529" height="529" alt="Danushka, smiling slightly, in a dark suit and tie">
+    <svg viewBox="0 0 1600 460" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+      <g class="stars">
+        <circle cx="60" cy="40" r="2"/><circle cx="640" cy="120" r="1.6"/><circle cx="760" cy="100" r="1.6"/><circle cx="900" cy="26" r="1.8"/><circle cx="1500" cy="60" r="2"/><circle cx="1560" cy="140" r="1.6"/>
+      </g>
+      <path class="far" d="M0 300C90 262 170 250 260 268S430 232 540 246s170 40 270 24 190-40 300-22 200-4 290 6 140-14 200-22V460H0Z"/>
+      <!-- Ethagala, the elephant-shaped rock above Kurunegala: trunk on the left, head, then the long back -->
+      <path class="rock" d="M610 372C660 356 690 330 714 292C732 262 752 226 792 212C830 199 868 206 890 226C902 237 916 236 932 222C984 176 1066 150 1160 150C1290 150 1392 190 1452 262C1492 310 1546 338 1600 346V460H610Z"/>
+      <path class="crease" d="M890 226C884 262 890 292 912 318M836 262c8-5 17-5 24 0M1010 214c60-26 130-34 200-26M1110 262c70-14 150-8 214 22"/>
+      <path class="trees" d="M0 352c26-20 50-22 74-8 18-24 54-28 78-6 26-20 62-16 80 8 22-18 60-18 82 4 26-20 58-18 80 4 30-20 60-14 80 6 28-18 62-14 82 6 30-16 64-12 84 6 30-18 62-12 84 6 28-16 60-14 84 4 26-18 66-16 88 4 28-18 64-16 86 2 30-18 64-14 86 4 28-16 62-14 84 4 30-18 62-14 86 2 26-14 60-14 84 4 28-18 56-14 78 0 26-14 56-12 80 0V460H0Z"/>
+      <path class="field" d="M0 392C240 374 480 402 760 392S1300 378 1600 394V460H0Z"/>
+      <path class="field b" d="M0 418C300 404 560 430 860 416S1360 408 1600 422V460H0Z"/>
+      <path class="field c" d="M0 442C280 430 620 450 900 440S1400 434 1600 444V460H0Z"/>
+      <defs>
+        <g id="palm">
+          <path class="trunk" d="M-3 0C-1-50 3-96 14-140L20-139C11-95 6-50 6 0Z"/>
+          <path class="frond" d="M17-140C-4-166-34-164-52-140C-32-150-10-150 17-140ZM17-140C2-176-22-188-46-182C-22-176-2-162 17-140ZM17-140C18-176 40-194 64-190C42-180 28-164 17-140ZM17-140C36-164 66-164 84-140C64-150 42-150 17-140ZM17-140C-6-142-28-128-34-104C-20-122-4-134 17-140ZM17-140C40-142 62-128 68-104C54-122 38-134 17-140Z"/>
+          <g class="nut"><circle cx="12" cy="-134" r="5"/><circle cx="21" cy="-133" r="5"/><circle cx="16" cy="-127" r="5"/></g>
+        </g>
+      </defs>
+      <use href="#palm" transform="translate(1500 414) scale(1.35)"/>
+      <use href="#palm" transform="translate(1410 402) scale(-.95 .95)"/>
+      <use href="#palm" transform="translate(560 404) scale(.9)"/>
+      <use href="#palm" transform="translate(96 410) scale(1.1)"/>
+      <use href="#palm" transform="translate(168 402) scale(-.75 .75)"/>
+    </svg>
+  </div>
+</div>
+<p class="clock"><span class="wrap" id="clock">I work from Kurunegala, Sri Lanka (UTC+5:30), with people in any time zone.</span></p>
+
+<section id="work" class="wrap">
+  <h2>Things I’ve helped build</h2>
+
+  <article class="feature">
+    <img src="assets/img/lb-cim.webp" width="600" height="450" alt="LB CIM app screens showing an account balance, bill payments and fund transfers">
+    <div>
+      <h3>LB CIM, a mobile wallet for LB Finance</h3>
+      <p>People use it to pay bills, move money to any bank account, scan LankaQR codes and manage loans and fixed deposits. I was the lead engineer, working on wallet features, backend services and secure transaction APIs.</p>
+      <p class="figure"><strong>500,000+</strong> downloads on Google Play</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.cashinmobile.lb.customer">See LB CIM on Google Play</a></p>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article>
+      <h3>FriMi, Nations Trust Bank’s digital wallet</h3>
+      <p>I designed and built onboarding, payment and sign-in components, and helped with releases, production debugging and incidents. I worked closely with the bank’s business and compliance teams.</p>
+      <h3>Religious-AI, an open source chatbot</h3>
+      <p>It answers questions about different faiths and cites its sources. Input is moderated, and an automated test suite scores the quality of its answers. My team at Syeta Labs built it.</p>
+      <p><a href="https://religious-ai.syetalabs.org">Try Religious-AI</a></p>
+    </article>
+    <article class="assist">
+      <h3>Syeta Assist, a business assistant</h3>
+      <p>Owners ask about sales, cash flow and stock in plain English, and the answer comes from their own data.</p>
+      <div class="chat" role="img" aria-label="Example conversation: the owner asks what sold best this week, and the assistant answers with the product, the quantity sold and the stock left.">
+        <p class="ask">What sold best this week?</p>
+        <p class="reply">Red rice, 5 kg. You sold 64 bags and have 11 left, so you may want to reorder.</p>
       </div>
-    </main>
+      <p class="note">Example conversation with sample data</p>
+    </article>
+  </div>
 
-    <!--
-    - custom js link
-  -->
-    <script src="./assets/js/script.js"></script>
+  <ul class="shelf">
+    <li><img loading="lazy" src="assets/img/fixy.webp" width="600" height="450" alt="Fixy app screens"><h3>Fixy</h3><p>A marketplace where people find and book local services, with one app for customers and one for providers.</p></li>
+    <li><img loading="lazy" src="assets/img/my-vaccine.webp" width="600" height="450" alt="My Vaccine app screens"><h3>My Vaccine</h3><p>Vaccination booking at the nearest clinic, with maps and payments. Built in one month during the pandemic.</p></li>
+    <li><img loading="lazy" src="assets/img/immerse.webp" width="600" height="450" alt="Immerse app screens"><h3>Immerse</h3><p>A meditation app with guided music and video courses.</p></li>
+    <li><img loading="lazy" src="assets/img/paperplayer.webp" width="600" height="450" alt="Paperplayer app screens"><h3>Paperplayer</h3><p>Point your camera at a record sleeve, and it recognises the album and downloads the music.</p></li>
+    <li><img loading="lazy" src="assets/img/vantage-mris.webp" width="600" height="450" alt="Vantage MRIS app screens"><h3>Vantage MRIS</h3><p>Axienta’s app for medical sales reps. I led the mobile team there, moving a six-year-old Android app to Flutter.</p></li>
+    <li><img loading="lazy" src="assets/img/tunerolf.webp" width="600" height="450" alt="TuneRolf logo and photos of people trying the head massager"><h3>TuneRolf</h3><p>A head massager that moves in time with your music. It won third place at two competitions in 2018.</p></li>
+  </ul>
+</section>
 
-    <!--
-    - ionicon link
-  -->
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-  </body>
+<section id="clients" class="band leaf">
+  <div class="wrap">
+    <h2>If you have a project</h2>
+    <p class="lede">Tell me what you’re trying to do, in your own words. You don’t need a specification. I’ll ask about the business first and the technology second.</p>
+    <div class="split">
+      <dl>
+        <dt>Web apps and SaaS products</dt>
+        <dd>From first idea to a working product with accounts, payments and an admin panel.</dd>
+        <dt>Mobile apps</dt>
+        <dd>One Flutter codebase for iPhone and Android, through to the app stores.</dd>
+        <dt>AI assistants and chatbots</dt>
+        <dd>Answers drawn from your own documents and data, with sources, and a clear “I don’t know” when there isn’t one.</dd>
+        <dt>Architecture reviews and rescues</dt>
+        <dd>For an app that is slow, fragile or left behind by its last developer.</dd>
+      </dl>
+      <div>
+        <h3>How we’d work together</h3>
+        <ol class="steps">
+          <li><strong>We talk.</strong> A short call or a few messages, at a time that suits you.</li>
+          <li><strong>You get a plan.</strong> What to build first, how long it takes and what it costs.</li>
+          <li><strong>I build, you watch it grow.</strong> Regular updates and working demos, so there are no surprises.</li>
+          <li><strong>We launch.</strong> You own all the code, and I stay on to fix and support it.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="doors"><a class="button" href="https://wa.me/94719507754">Message me on WhatsApp</a> <a class="button second" href="https://www.upwork.com/freelancers/~01ff99e4ed696d5c0a">Hire me on Upwork</a></p>
+  </div>
+</section>
+
+<section class="wrap reviews" aria-labelledby="reviews">
+  <h2 id="reviews">What clients say</h2>
+  <blockquote class="big">
+    <p>Danushka is great! He’s responsive, productive, knowledgeable, and personable. He even goes one step further to suggest improvements and optimizations.</p>
+    <footer>Client on a Flutter app, 2022</footer>
+  </blockquote>
+  <div class="three">
+    <blockquote><p>Danushka was a clear communicator who is committed to quality development and following all the best practises.</p><footer>Client on a React and Firebase web app, 2026</footer></blockquote>
+    <blockquote><p>Danushka did a more than exceptional job with the project by fixing all the issues in a short time.</p><footer>Client on a Next.js app, 2026</footer></blockquote>
+    <blockquote><p>He did everything I asked and went above and beyond. Anything he didn’t know, he quickly researched and found a resolution immediately.</p><footer>Client on a Solidity smart contract, 2022</footer></blockquote>
+  </div>
+  <p>These are from <a href="https://www.upwork.com/freelancers/~01ff99e4ed696d5c0a">my Upwork profile</a>, where I have a 100% Job Success score.</p>
+</section>
+
+<section id="recruiters" class="band sky">
+  <div class="wrap">
+    <h2>If you’re hiring</h2>
+    <p class="lede">I’m interested in senior engineering, tech lead and software architect roles: remote anywhere, or on site in Sri Lanka. I like owning a problem from the first conversation to production, and helping the people around me do their best work.</p>
+    <p class="doors"><a class="button" href="https://www.linkedin.com/in/dna-danushka/">View my LinkedIn</a> <a class="button second" href="mailto:danushka@syetalabs.org?subject=Your%20CV">Email me for my CV</a></p>
+
+    <div class="split career">
+      <div>
+        <h3>Experience</h3>
+        <ol class="jobs">
+          <li><p class="when">Apr 2026 to now</p><div><h4>Senior Software Engineer, MO Marketplace</h4><p>Backend services for an e-commerce marketplace with Node.js, NestJS, Prisma and Redis, plus Shopify apps and integrations.</p></div></li>
+          <li><p class="when">May 2023 to Mar 2026</p><div><h4>Technology Consultant, Boolean Labs</h4><p>Placed with three organisations:</p>
+            <ul>
+              <li><strong>Nations Trust Bank</strong>, Senior Software Engineer. Onboarding, payments and authentication for the FriMi wallet.</li>
+              <li><strong>Shield Technologies</strong>, Senior Software Engineer and Solution Lead. Design decisions, mentoring, code reviews and AWS deployments.</li>
+              <li><strong>LB Finance</strong>, lead engineer on the LB CIM wallet. Backend services, faster SQL queries and secure transaction APIs.</li>
+            </ul></div></li>
+          <li><p class="when">Mar to Nov 2022</p><div><h4>Software Engineer, Axienta</h4><p>Led the mobile team moving an Android product to Flutter, and brought in CI/CD and structured releases.</p></div></li>
+          <li><p class="when">Since 2020</p><div><h4>Syeta Labs</h4><p>A software company I founded and ran alongside my engineering roles. I owned architecture and delivery for clients, and led a team of up to 15.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>What I work with</h3>
+        <dl class="skills">
+          <dt>Backend</dt><dd>Node.js, NestJS, Java, Spring Boot, Python, FastAPI, REST, GraphQL</dd>
+          <dt>Web and mobile</dt><dd>TypeScript, React, Next.js, Flutter, Android</dd>
+          <dt>Data</dt><dd>PostgreSQL, SQL Server, MySQL, Redis, Prisma</dd>
+          <dt>Cloud and delivery</dt><dd>AWS, Azure, Docker, GitHub Actions, code review</dd>
+          <dt>AI</dt><dd>RAG, tool calling, MCP servers, answer-quality testing, Claude and OpenAI APIs</dd>
+        </dl>
+        <h3>Education and community</h3>
+        <p>BSc Eng in Computer Engineering, University of Peradeniya, 2015 to 2019.</p>
+        <p>Member of the Institution of Engineers Sri Lanka and the IET. Technical delegate at the Singapore Fintech Festival 2025.</p>
+        <p>I speak English and Sinhala fluently, and basic Tamil.</p>
+        <h3>Writing</h3>
+        <p><a href="https://medium.com/@dnadanushka/flutter-easy-architecture-with-riverpod-and-hookconsumerwidget-7eb581d0f4e">Flutter MVP architecture with Riverpod</a></p>
+        <p><a href="https://www.linkedin.com/pulse/embracing-true-professionalism-its-more-than-just-ariyarathna/">Embracing true professionalism</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="band night">
+  <div class="wrap contact">
+    <div>
+      <h2>Say hello</h2>
+      <p class="lede">A role, a project, or an idea you’d like a second opinion on: I’m happy to hear about it.</p>
+    </div>
+    <ul>
+      <li>WhatsApp <a href="https://wa.me/94719507754">+94 71 950 7754</a></li>
+      <li>Email <a href="mailto:danushka@syetalabs.org">danushka@syetalabs.org</a></li>
+      <li>LinkedIn <a href="https://www.linkedin.com/in/dna-danushka/">dna-danushka</a></li>
+      <li>GitHub <a href="https://github.com/dnadanushka">dnadanushka</a></li>
+    </ul>
+  </div>
+  <p class="wrap colophon">Danushka Nuwan Ariyarathna, Kurunegala, Sri Lanka. The hill at the top of this page is Ethagala, the elephant rock above my town. Its sky follows the time of day here.</p>
+</footer>
+<script src="assets/js/clock.js"></script>
+</body>
 </html>
